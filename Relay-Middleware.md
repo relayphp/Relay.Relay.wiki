@@ -1,4 +1,4 @@
-This is a list of middleware packages that work with Pipeline. Please feel free to add your own.
+This is a list of middleware packages that work with Relay. Please feel free to add your own.
 
 - (UPCOMING) `Radar\Middleware\ExceptionHandler` to handle exceptions.
 
