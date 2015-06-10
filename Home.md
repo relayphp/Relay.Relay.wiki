@@ -1,1 +1,1 @@
-Welcome to the Pipeline wiki! Take a look the list of [Pipeline middleware](https://github.com/pipelinephp/Pipeline.Pipeline/wiki/Pipeline-Middleware).
+Welcome to the Relay wiki! Take a look the list of [Relay middleware](https://github.com/pipelinephp/Pipeline.Pipeline/wiki/Relay-Middleware).
