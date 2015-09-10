@@ -5,3 +5,19 @@ This is a list of middleware packages that work with Relay. Note that the only r
     - ExceptionHandler
 - [Tonis](https://github.com/tonis-io)
     - [ResponseTime](https://github.com/tonis-io/response-time)
+- [oscarotero](https://github.com/oscarotero/psr7-middlewares)
+    - AuraRouter
+    - AuraSession
+    - BasePath
+    - BasicAuthentication
+    - Cache
+    - ClientIp
+    - DigestAuthentication
+    - ErrorHandler
+    - FastRoute
+    - Firewall
+    - FormatNegotiator
+    - LanguageNegotiator
+    - Minify
+    - SaveResponse
+    - TrailingSlash
